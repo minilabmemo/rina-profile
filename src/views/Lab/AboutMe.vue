@@ -62,7 +62,7 @@
                   <i class="bi bi-github" aria-hidden="true"></i>
                   <span>GitHub · minilabmemo</span>
                 </a>
-                <a
+                <!-- <a
                   href="https://minilabmemo.github.io/memo-code-blog/"
                   class="about-link-chip"
                   target="_blank"
@@ -70,7 +70,7 @@
                 >
                   <i class="bi bi-journal-text" aria-hidden="true"></i>
                   <span>Memo · 前後端開發雜記</span>
-                </a>
+                </a> -->
                 <a
                   href="https://www.instagram.com/minilabmemo/"
                   class="about-link-chip"
