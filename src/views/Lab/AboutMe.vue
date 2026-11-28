@@ -33,7 +33,7 @@
           <h2 class="section-title serif-font">About Me</h2>
           <div class="section-accent"></div>
 
-          <div class="outline-border item about-card mt-4">
+          <div class="outline-border item about-card mt-3">
             <div class="about-avatar">
               <TypingEffect />
               <CircleImage src="https://avatars.githubusercontent.com/u/112948083?v=4" />
@@ -223,8 +223,8 @@
 
             <div class="col-12 col-md-4">
               <div class="outline-border item skill-detail-card h-100">
-                <h3 class="skill-detail-title">學習中</h3>
-                <p class="skill-detail-subtitle">Work &amp; Study</p>
+                <h3 class="skill-detail-title">持續學習</h3>
+                <p class="skill-detail-subtitle">Continuous Learning</p>
                 <ul class="skill-detail-list">
                   <li>各種 AI Coding 工具</li>
                   <li>Nuxt SSR / SSG 網站架構</li>
@@ -306,7 +306,7 @@
           <h2 class="section-title serif-font">Works</h2>
           <div class="section-accent"></div>
 
-          <div class="tag-filter mt-4 mb-4">
+          <div class="tag-filter mt-3 mb-3">
             <div class="d-flex flex-wrap gap-2 justify-content-start align-items-center">
               <i class="bi bi-funnel filter-icon" aria-hidden="true"></i>
               <button
@@ -387,7 +387,7 @@ onMounted(() => {
 
   max-width: 1000px;
   margin-inline: auto;
-  padding: 1.5rem 1.25rem 4rem;
+  padding: 0.25rem 1.25rem 3.5rem;
   color: var(--lab-ink);
   line-height: 1.6;
 }
@@ -414,12 +414,12 @@ onMounted(() => {
 }
 
 .lab-section {
-  margin-block: 4rem;
+  margin-block: 2.75rem;
   scroll-margin-top: 5.5rem;
 }
 
 .lab-section--first {
-  margin-top: 2.25rem;
+  margin-top: 1.5rem;
 }
 
 .section-title {
@@ -464,7 +464,7 @@ onMounted(() => {
   grid-template-columns: 200px minmax(0, 1fr);
   gap: 1.5rem 2.25rem;
   align-items: center;
-  padding: 2rem 2.25rem;
+  padding: 1.5rem 2rem;
 }
 
 .about-avatar {
@@ -475,14 +475,14 @@ onMounted(() => {
 }
 
 .about-avatar :deep(.circle-mask) {
-  width: 156px;
-  height: 156px;
+  width: 140px;
+  height: 140px;
   border: 3px solid var(--lab-surface-warm);
   box-shadow: 0 8px 20px rgba(78, 52, 46, 0.12);
 }
 
 .about-avatar :deep(.dialogue-box) {
-  margin-bottom: 1.15rem;
+  margin-bottom: 0.85rem;
   background-color: var(--lab-surface-warm);
   border-color: var(--lab-border-strong);
   color: var(--lab-ink);
@@ -979,11 +979,11 @@ onMounted(() => {
 
 @media (max-width: 767.98px) {
   .lab-page {
-    padding: 1rem 1rem 3rem;
+    padding: 0.25rem 1rem 2.5rem;
   }
 
   .lab-section {
-    margin-block: 3rem;
+    margin-block: 2.25rem;
   }
 
   .about-card {
