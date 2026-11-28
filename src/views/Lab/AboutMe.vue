@@ -63,7 +63,7 @@
                   </h1>
                 </div>
                 <div class="mt-2 mb-3 text-secondary">
-                  擁有豐富的後端開發經驗，自學前端技術，具備全端開發能力。熱愛探索能提升效率或帶來趣味的各類工具。
+                  擁有豐富的後端開發經驗，具備全端網頁開發與架設部署能力；目前經營 AI 技術分享部落格，持續實踐網站架構、SEO 與 AI 輔助開發。
                 </div>
 
                 <div
@@ -242,8 +242,8 @@
                 <h6 class="fw-bolder">學習中（Work And Study About）</h6>
                 <ul class="fw-lighter">
                   <li>各種 AI Coding 工具</li>
-                  <li>運用 Nuxt 3 架構撰寫網站</li>
-                  <li>動畫 Rive 製作</li>
+                  <li>Nuxt SSR / SSG 網站架構</li>
+                  <li>Technical SEO 與搜尋引擎優化</li>
                 </ul>
               </div>
             </div>
